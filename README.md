@@ -23,6 +23,7 @@
 | **component-description** | 컴포넌트 description(명세서) 자동 작성 — Figma 노드→5섹션(Theme·Context·Anatomy·Guidelines·Behavior). ODS 자동 참조, 피그마 직접 반영(텍스트 교체·항목 추가) | `/cd` / `컴포넌트 설명 써줘` / `description 작성` | Gina | ✅ 운영 중 |
 | **lofi-wire** | Lo-fi 와이어프레임 HTML 생성 — 구조 합의·옵션 비교·개념 시각화·핸드오프 전 검토용. 그레이스케일 톤 + 공용 컴포넌트 라이브러리 자동 적용, 마스킹 후 개인 GitHub Pages로 공유 가능 | `와이어 만들어줘` / `lofi` / `구조 보여줘` / `옵션 비교` | Deeer | ✅ 운영 중 |
 | **anti-slop** | LifeService UXUI 지식 위키를 LLM Wiki 패턴으로 유지·조회 — ingest(새 소스를 녹임) / query(위키로 답하고 되적재) / lint(모순·stale·고아·드리프트 검진 7종). 위키·원전을 스킬 폴더에 동봉 | `위키에 넣어줘` / `위키 린트 돌려줘` / `위키에서 찾아줘` | Jisun | ✅ 운영 중 |
+| **lokalise-key** | 앱 네이티브 문구의 Lokalise 키를 String ID 규칙 문서 기준으로 이름 제안, 확인 후 API로 등록하고 다시 조회해 검증. 피그마 Lokalise Keys 표기까지. 방금 만든 키의 이름 바꾸기, 삭제는 안전 조건 안에서만. 개인 Lokalise API 토큰(키체인) 필요 | `로컬라이즈 키 등록해줘` / `Lokalise 키 만들어줘` | Deeer | 🧪 베타 |
 
 ---
 
@@ -43,6 +44,7 @@
 - log-query: ~/claude-skills/skills/log-query/SKILL.md
 - log-spec: ~/claude-skills/skills/log-spec/SKILL.md
 - jira-qa-bug: ~/claude-skills/skills/jira-qa-bug/SKILL.md
+- lokalise-key: ~/claude-skills/skills/lokalise-key/SKILL.md
 - admin-hub: ~/claude-skills/skills/admin-hub/SKILL.md
 - component-description: ~/claude-skills/skills/component-description/SKILL.md
 - lofi-wire: ~/claude-skills/skills/lofi-wire/SKILL.md
